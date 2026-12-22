@@ -1,6 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#0b1220"/></linearGradient><linearGradient id="accent" x1="0" x2="1"><stop stop-color="#8b5cf6"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
-<rect width="1200" height="360" rx="22" fill="url(#bg)"/><g opacity=".18" stroke="#38bdf8"><path d="M0 70H1200M0 145H1200M0 220H1200M0 295H1200"/><path d="M600 0V360M800 0V360M1000 0V360"/></g>
-<text x="52" y="72" fill="#94a3b8" font-family="Arial,sans-serif" font-size="18">Hi, I'm</text><text x="52" y="132" fill="#f8fafc" font-family="Arial,sans-serif" font-size="48" font-weight="700">Paulo Davi <tspan fill="#60a5fa">Ramos</tspan></text><text x="52" y="174" fill="#60a5fa" font-family="Arial,sans-serif" font-size="19">Software Engineering • AI Engineering • Cloud &amp; Platform</text><text x="52" y="218" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="19">Building intelligent systems from AI to production infrastructure.</text>
-<g font-family="Arial,sans-serif" text-anchor="middle"><g transform="translate(655 70)"><rect width="120" height="92" rx="14" fill="#0f172a" stroke="#8b5cf6"/><circle cx="60" cy="31" r="13" fill="none" stroke="#a78bfa" stroke-width="3"/><text x="60" y="66" fill="#e2e8f0" font-size="14" font-weight="700">AI / LLMs</text></g><text x="795" y="120" fill="#60a5fa" font-size="26">→</text><g transform="translate(820 70)"><rect width="120" height="92" rx="14" fill="#0f172a" stroke="#3b82f6"/><text x="60" y="39" fill="#60a5fa" font-size="26">&lt;/&gt;</text><text x="60" y="66" fill="#e2e8f0" font-size="14" font-weight="700">BACKEND</text></g><text x="960" y="120" fill="#60a5fa" font-size="26">→</text><g transform="translate(985 70)"><rect width="150" height="92" rx="14" fill="#0f172a" stroke="#22d3ee"/><text x="75" y="38" fill="#22d3ee" font-size="24">▣</text><text x="75" y="66" fill="#e2e8f0" font-size="14" font-weight="700">CONTAINERS</text></g><path d="M715 180V230H875" stroke="#64748b" stroke-width="2" fill="none"/><path d="M880 180V230H1040" stroke="#64748b" stroke-width="2" fill="none"/><g transform="translate(800 230)"><rect width="150" height="80" rx="14" fill="#0f172a" stroke="#3b82f6"/><text x="75" y="34" fill="#60a5fa" font-size="22">CI/CD</text><text x="75" y="58" fill="#cbd5e1" font-size="13">Automation</text></g><text x="965" y="275" fill="#60a5fa" font-size="26">→</text><g transform="translate(995 230)"><rect width="140" height="80" rx="14" fill="#0f172a" stroke="#f59e0b"/><text x="70" y="34" fill="#fbbf24" font-size="21">CLOUD</text><text x="70" y="58" fill="#cbd5e1" font-size="13">AWS • IaC</text></g></g><rect x="52" y="270" width="520" height="3" rx="2" fill="url(#accent)"/><text x="52" y="310" fill="#94a3b8" font-family="Arial,sans-serif" font-size="15">AI → Automation → Backend → Containers → Cloud → Reliability</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Paulo Ramos — Fullstack Developer · DevOps and Cloud · Applied AI">
+  <defs>
+    <linearGradient id="studio-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082418"/>
+      <stop offset="52%" stop-color="#0b2f20"/>
+      <stop offset="100%" stop-color="#144933"/>
+    </linearGradient>
+    <radialGradient id="mint-glow" cx="28%" cy="105%" r="65%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#1a5a40" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b2f20" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#eef8f3"/>
+      <stop offset="100%" stop-color="#b9daca"/>
+    </linearGradient>
+    <filter id="ticket-shadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#04120c" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="eng-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#cfeee0" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="340" rx="18" fill="url(#studio-bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#mint-glow)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#eng-grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" fill="none" stroke="#266e4f" stroke-width="1.5"/>
+
+  <!-- Top Left Status Bar -->
+  <g transform="translate(56, 38)">
+    <rect width="414" height="30" rx="6" fill="#11402c" stroke="#266e4f" stroke-width="1"/>
+    <circle cx="16" cy="15" r="4.5" fill="#6ee7b7"/>
+    <text x="30" y="19.5" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">ONLINE // FULLSTACK · DEVOPS &amp; CLOUD · APPLIED AI</text>
+  </g>
+
+  <!-- Brand Typography -->
+  <g transform="translate(56, 146)">
+    <text x="0" y="0" fill="url(#name-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2">PAULO RAMOS</text>
+    <text x="2" y="34" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="600" letter-spacing="0.4">Fullstack Developer  ·  Evidence over claims</text>
+  </g>
+
+  <!-- Value Proposition -->
+  <g transform="translate(56, 218)">
+    <text x="0" y="0" fill="#f5faf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Building end-to-end web products, resilient APIs and cloud-native platforms</text>
+    <text x="0" y="25" fill="#b9daca" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">from UI and PostgreSQL to hardened containers, IaC, OIDC CI/CD and observability.</text>
+  </g>
+
+  <!-- Bottom Meta Chips -->
+  <g transform="translate(56, 276)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">
+    <rect x="0" y="0" width="164" height="28" rx="5" fill="#11402c" stroke="#266e4f"/>
+    <text x="82" y="18" text-anchor="middle" fill="#cfeee0">01 CORE: FULLSTACK</text>
+
+    <rect x="176" y="0" width="184" height="28" rx="5" fill="#11402c" stroke="#266e4f"/>
+    <text x="268" y="18" text-anchor="middle" fill="#a3e6c6">02 PROD: DEVOPS &amp; CLOUD</text>
+
+    <rect x="372" y="0" width="212" height="28" rx="5" fill="#11402c" stroke="#449470"/>
+    <text x="478" y="18" text-anchor="middle" fill="#f4b966">03 APPLIED AI · VERIFIED-ONLY</text>
+  </g>
+
+  <!-- Right Paper Ticket Card (Signature Portfolio Motif) -->
+  <g transform="translate(772, 54)" filter="url(#ticket-shadow)">
+    <rect width="372" height="232" rx="10" fill="#f8fbf9"/>
+    <rect x="0.75" y="0.75" width="370.5" height="230.5" rx="9.25" fill="none" stroke="#cfeee0" stroke-width="1.5"/>
+
+    <!-- 4 Emerald Corner Pins -->
+    <circle cx="18" cy="18" r="5" fill="#0b2f20"/>
+    <circle cx="354" cy="18" r="5" fill="#0b2f20"/>
+    <circle cx="18" cy="214" r="5" fill="#0b2f20"/>
+    <circle cx="354" cy="214" r="5" fill="#0b2f20"/>
+
+    <!-- Ticket Header -->
+    <text x="34" y="54" fill="#0d0f0e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.6">FULLSTACK DEV</text>
+    <rect x="276" y="33" width="62" height="22" rx="4" fill="#0b2f20"/>
+    <text x="307" y="48" text-anchor="middle" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700">2026</text>
+
+    <!-- Row 1 -->
+    <line x1="34" y1="74" x2="338" y2="74" stroke="#0b2f20" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="34" y="96" fill="#1a5a40" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">APP</text>
+    <text x="338" y="96" text-anchor="end" fill="#0d0f0e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">REACT · NEXT.JS · TS · FASTAPI · GO</text>
+
+    <!-- Row 2 -->
+    <line x1="34" y1="112" x2="338" y2="112" stroke="#0b2f20" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="34" y="134" fill="#1a5a40" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">OPS</text>
+    <text x="338" y="134" text-anchor="end" fill="#0d0f0e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">AWS · TERRAFORM · DOCKER · K8S</text>
+
+    <!-- Row 3 -->
+    <line x1="34" y1="150" x2="338" y2="150" stroke="#0b2f20" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="34" y="172" fill="#1a5a40" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">SEC</text>
+    <text x="338" y="172" text-anchor="end" fill="#0d0f0e" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">OIDC · TRIVY · SBOM · PROMETHEUS</text>
+
+    <!-- Row 4 -->
+    <line x1="34" y1="188" x2="338" y2="188" stroke="#0b2f20" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="34" y="210" fill="#1a5a40" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">LIVE</text>
+    <text x="338" y="210" text-anchor="end" fill="#0b2f20" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700">VDSTELECOM.COM.BR · 5 AUDIT CASES</text>
+  </g>
 </svg>

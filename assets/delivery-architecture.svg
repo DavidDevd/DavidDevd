@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="End-to-End Engineering Delivery Pipeline: Application, CI and Supply Chain, Cloud and IaC, Observability and Production">
+  <defs>
+    <linearGradient id="arch-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09271b"/>
+      <stop offset="100%" stop-color="#103b29"/>
+    </linearGradient>
+    <pattern id="arch-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#cfeee0" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#6ee7b7"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="236" rx="14" fill="url(#arch-bg)"/>
+  <rect width="1200" height="236" rx="14" fill="url(#arch-grid)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="13.25" fill="none" stroke="#266e4f" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">DELIVERY ARCHITECTURE // END-TO-END OWNERSHIP (VERIFIED-ONLY POLICY)</text>
+  <text x="1168" y="34" text-anchor="end" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">build once → verify → promote → observe</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(32, 54)">
+    <rect width="256" height="114" rx="10" fill="#11402c" stroke="#449470" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">01 // APPLICATION &amp; DATA</text>
+    <text x="16" y="49" fill="#f5faf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Fullstack Core</text>
+    <text x="16" y="72" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">React · Next.js · TypeScript</text>
+    <text x="16" y="90" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">FastAPI · Go · Java · Postgres</text>
+    <text x="16" y="105" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">RBAC · Sessions · REST · Migrations</text>
+  </g>
+
+  <line x1="292" y1="111" x2="320" y2="111" stroke="#6ee7b7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(326, 54)">
+    <rect width="256" height="114" rx="10" fill="#11402c" stroke="#449470" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">02 // CI &amp; SUPPLY CHAIN</text>
+    <text x="16" y="49" fill="#f5faf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Automated Gates</text>
+    <text x="16" y="72" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">GitHub Actions · OIDC (0 keys)</text>
+    <text x="16" y="90" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">Trivy · Syft SBOM · SHA Digests</text>
+    <text x="16" y="105" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Pytest · Vitest · Playwright · axe</text>
+  </g>
+
+  <line x1="586" y1="111" x2="614" y2="111" stroke="#6ee7b7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(620, 54)">
+    <rect width="256" height="114" rx="10" fill="#11402c" stroke="#449470" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">03 // CLOUD &amp; INFRASTRUCTURE</text>
+    <text x="16" y="49" fill="#f5faf7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Reproducible Runtime</text>
+    <text x="16" y="72" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">AWS · Terraform · Ansible</text>
+    <text x="16" y="90" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">Docker · Compose · Kubernetes</text>
+    <text x="16" y="105" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">Non-root · Read-only · SSM · IMDSv2</text>
+  </g>
+
+  <line x1="880" y1="111" x2="908" y2="111" stroke="#6ee7b7" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(914, 54)">
+    <rect width="254" height="114" rx="10" fill="#1a5a40" stroke="#6ee7b7" stroke-width="1.4"/>
+    <text x="16" y="24" fill="#6ee7b7" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">04 // OBSERVABILITY &amp; PROD</text>
+    <text x="16" y="49" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Verified Operation</text>
+    <text x="16" y="72" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">NGINX · Caddy · Prometheus</text>
+    <text x="16" y="90" fill="#cfeee0" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">Grafana · Health Probes · HPA</text>
+    <text x="16" y="105" fill="#ffffff" font-family="'SFMono-Regular', Consolas, monospace" font-size="10">ADRs · Runbooks · vdstelecom.com.br</text>
+  </g>
+
+  <!-- Bottom Applied AI Rail (Honest / Verified-Only) -->
+  <g transform="translate(32, 184)">
+    <rect width="1136" height="34" rx="7" fill="#0d3524" stroke="#f4b966" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+    <text x="16" y="21.5" fill="#f4b966" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700">APPLIED AI &amp; LLMOPS ARCHITECTURE (PLANNED / VERIFIED-ONLY)</text>
+    <text x="1120" y="21.5" text-anchor="end" fill="#b9daca" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">Agents · RAG · Deterministic Guardrails · CI Eval Gates built on verified platform controls</text>
+  </g>
+</svg>
